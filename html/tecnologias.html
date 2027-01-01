@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0C1B33" />
+    <meta
+      name="description"
+      content="Conheça cinco tecnologias emergentes: nanotecnologia, inteligência artificial, IoT e drones, biotecnologia e impressão 3D."
+    />
+    <title>Tecnologias | NFA — Novas Tecnologias para o Futuro de África</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_AO" />
+    <meta property="og:title" content="Tecnologias | NFA" />
+    <meta
+      property="og:description"
+      content="Conheça cinco tecnologias emergentes: nanotecnologia, inteligência artificial, IoT e drones, biotecnologia e impressão 3D."
+    />
+    <meta property="og:image" content="../assets/images/og-cover.jpg" />
+
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png" />
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nfa-theme");
+          if (
+            t === "dark" ||
+            !t
+          ) {
+            document.documentElement.setAttribute("data-theme", "dark");
+            var m = document.querySelector('meta[name="theme-color"]');
+            if (m) m.setAttribute("content", "#0C1B33");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+    <link rel="stylesheet" href="../assets/css/extras.css" />
+  </head>
+  <body data-page="tecnologias">
+    <a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../index.html" aria-label="NFA — Página inicial">
+          <img src="../assets/images/nfa-logo.webp" alt="Logótipo da NFA" width="48" height="48" />
+          <span>
+            <strong>NFA<span class="brand-dot">.</span></strong>
+            <small>Novas Tecnologias para<br />o Futuro de África</small>
+          </span>
+        </a>
+
+        <nav class="navigation" aria-label="Menu principal">
+          <div class="nav-item">
+            <div class="nav-control">
+              <a href="../index.html">Início</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Início" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="../index.html#pistas">As cinco pistas <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="../index.html#curiosidade">Sabia que…? <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <div class="nav-control active">
+              <a href="tecnologias.html" aria-current="page">Tecnologias</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Tecnologias" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="tecnologias.html#nanotecnologia">Nanotecnologia <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#inteligencia-artificial">Inteligência Artificial <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#iot-drones">IoT e Drones <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#biotecnologia">Biotecnologia <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#impressao-3d">Impressão 3D <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#viagem">Viagem pelas Tecnologias <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#simulador">Simulador de Problemas <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#mapa">Mapa de África <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#glossario">Glossário <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <div class="nav-control">
+              <a href="galeria.html">Galeria</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Galeria" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="galeria.html#videos">Vídeos <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="galeria.html#imagens">Imagens <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="galeria.html#curiosidades">Curiosidades <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="galeria.html#quiz">Quiz <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <div class="nav-control">
+              <a href="sobre.html">Sobre Nós</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Sobre Nós" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="sobre.html#objetivos">Objetivos do projeto <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="sobre.html#equipa">Equipa <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="mobile-theme-row">
+            <span>Aparência</span>
+            <button type="button" class="theme-toggle" data-theme-toggle aria-label="Mudar para modo escuro" aria-pressed="false">
+              <span data-theme-icon></span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Mudar para modo escuro" aria-pressed="false">
+            <span data-theme-icon></span>
+          </button>
+
+          <button type="button" class="button contact-button" data-open="contact">
+            Vamos conversar
+            <svg class="diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg>
+          </button>
+
+          <button type="button" class="mobile-toggle" aria-label="Abrir navegação" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section class="page-heading">
+        <div class="container">
+          <span class="eyebrow">DESCOBRIR AS TECNOLOGIAS</span>
+          <h1>Cinco tecnologias.<br /><span>Um só futuro.</span></h1>
+          <p>Abra cada cartão para descobrir como funciona cada tecnologia e o que pode fazer por África.</p>
+          <div class="heading-atom" aria-hidden="true"><svg width="210" height="210" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.4 19.4 9.8 16.6 18.4H7.4L4.6 9.8ZM12 4.4 7.4 18.4M12 4.4l4.6 14M4.6 9.8h14.8" stroke-width=".8" /><circle cx="12" cy="4" r="2.2" /><circle cx="20" cy="9.8" r="2.2" /><circle cx="17" cy="19.2" r="2.2" /><circle cx="7" cy="19.2" r="2.2" /><circle cx="4" cy="9.8" r="2.2" /></svg></div>
+        </div>
+      </section>
+
+      <section class="container section emergentes-section" id="emergentes">
+        <div class="emergentes-text" data-reveal>
+          <span class="eyebrow">ANTES DE COMEÇAR</span>
+          <h2>Afinal, o que são<br /><span>tecnologias emergentes?</span></h2>
+          <p>São tecnologias recentes ou em rápida evolução, com capacidade para mudar a forma como vivemos, trabalhamos e resolvemos problemas. A NFA explica cinco.</p>
+        </div>
+        <div class="explore-progress" data-progress aria-live="polite" data-reveal style="--reveal-index: 1">
+          <span class="explore-progress-label"><strong data-progress-count>0</strong> de 5 tecnologias exploradas</span>
+          <span class="explore-progress-bar"><i data-progress-bar></i></span>
+          <small data-progress-done hidden>Explorou as cinco! <a href="galeria.html#quiz">Aceite o desafio do quiz</a>.</small>
+        </div>
+      </section>
+
+      <section class="container section tech-cards-section">
+        <div class="area-grid all-areas">
+          <button type="button" id="nanotecnologia" class="area-card" data-tech="0" data-reveal style="--reveal-index: 0">
+            <div class="card-image">
+              <img src="../assets/images/nano-hero.webp" alt="Ilustração sobre Nanotecnologia: materiais e partículas à escala nanométrica" loading="lazy" />
+              <span class="card-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(45 12 12)" /><ellipse cx="12" cy="12" rx="10" ry="4" transform="rotate(-45 12 12)" /><circle cx="12" cy="12" r="1.5" /></svg></span>
+              <span class="card-number">01</span>
+            </div>
+            <div class="card-content">
+              <span class="micro">À ESCALA DO ÁTOMO</span>
+              <h3>Nanotecnologia <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></span></h3>
+              <p>Materiais milhares de vezes mais finos do que um fio de cabelo.</p>
+            </div>
+          </button>
+          <button type="button" id="inteligencia-artificial" class="area-card" data-tech="1" data-reveal style="--reveal-index: 1">
+            <div class="card-image">
+              <img src="../assets/images/inteligencia-artificial.webp" alt="Ilustração sobre Inteligência Artificial: ligação entre humano e sistemas inteligentes" loading="lazy" />
+              <span class="card-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="4" cy="7" r="2" /><circle cx="4" cy="17" r="2" /><circle cx="12" cy="4" r="2" /><circle cx="12" cy="12" r="2" /><circle cx="12" cy="20" r="2" /><circle cx="20" cy="12" r="2" /><path d="m6 6.3 4-1.5M5.7 8.2l4.6 2.7M5.7 15.8l4.6-2.7M6 17.7l4 1.5M13.7 5.2l4.7 5.3M14 12h4M13.7 18.8l4.7-5.3" /></svg></span>
+              <span class="card-number">02</span>
+            </div>
+            <div class="card-content">
+              <span class="micro">MÁQUINAS QUE APRENDEM</span>
+              <h3>Inteligência Artificial <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></span></h3>
+              <p>Sistemas que aprendem com dados e apoiam decisões.</p>
+            </div>
+          </button>
+          <button type="button" id="iot-drones" class="area-card" data-tech="2" data-reveal style="--reveal-index: 2">
+            <div class="card-image">
+              <img src="../assets/images/agricultura.webp" alt="Ilustração sobre IoT e Drones: drone agrícola a sobrevoar um campo de cultivo" loading="lazy" />
+              <span class="card-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8.5" y="9.5" width="7" height="5" rx="1.4" /><path d="M8.5 10.5 4 7M15.5 10.5 20 7M8.5 13.5 4 17M15.5 13.5 20 17M1 6.5h6M17 6.5h6M1 17.5h6M17 17.5h6" /></svg></span>
+              <span class="card-number">03</span>
+            </div>
+            <div class="card-content">
+              <span class="micro">O MUNDO LIGADO</span>
+              <h3>IoT e Drones <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></span></h3>
+              <p>Sensores e aparelhos que recolhem dados onde é preciso.</p>
+            </div>
+          </button>
+          <button type="button" id="biotecnologia" class="area-card" data-tech="3" data-reveal style="--reveal-index: 0">
+            <div class="card-image">
+              <img src="../assets/images/biotecnologia.webp" alt="Ilustração sobre Biotecnologia: hélice de ADN e estruturas celulares em ambiente científico" loading="lazy" />
+              <span class="card-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2c0 6.5 8 6.5 8 10s-8 3.5-8 10M16 2c0 6.5-8 6.5-8 10s8 3.5 8 10M9 5h6M9 19h6M10 8.5h4M10 15.5h4" /></svg></span>
+              <span class="card-number">04</span>
+            </div>
+            <div class="card-content">
+              <span class="micro">A VIDA COMO TECNOLOGIA</span>
+              <h3>Biotecnologia <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></span></h3>
+              <p>Organismos vivos ao serviço da saúde e da alimentação.</p>
+            </div>
+          </button>
+          <button type="button" id="impressao-3d" class="area-card" data-tech="4" data-reveal style="--reveal-index: 1">
+            <div class="card-image">
+              <img src="../assets/images/impressao-3d.webp" alt="Ilustração sobre Impressão 3D: impressora a fabricar um objeto camada a camada" loading="lazy" />
+              <span class="card-icon"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 2 9 5v10l-9 5-9-5V7ZM3 7l9 5 9-5M12 12v10M3 12l9 5 9-5" /></svg></span>
+              <span class="card-number">05</span>
+            </div>
+            <div class="card-content">
+              <span class="micro">DO DIGITAL AO REAL</span>
+              <h3>Impressão 3D <span><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></span></h3>
+              <p>Objetos criados camada a camada a partir de um modelo digital.</p>
+            </div>
+          </button>
+        </div>
+        <div class="information-note" data-reveal>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 4.4 19.4 9.8 16.6 18.4H7.4L4.6 9.8ZM12 4.4 7.4 18.4M12 4.4l4.6 14M4.6 9.8h14.8" stroke-width=".8" /><circle cx="12" cy="4" r="2.2" /><circle cx="20" cy="9.8" r="2.2" /><circle cx="17" cy="19.2" r="2.2" /><circle cx="7" cy="19.2" r="2.2" /><circle cx="4" cy="9.8" r="2.2" /></svg>
+          <p>Os exemplos apresentados têm caráter educativo e dependem de investigação científica, avaliação de segurança e contexto de utilização. Em cada tecnologia distinguimos entre aplicações já <strong>em uso</strong> e aplicações <strong>em investigação</strong>.</p>
+        </div>
+        <nav class="extras-nav" aria-label="Atalhos para módulos interativos">
+          <a href="#viagem">Viagem pelas Tecnologias</a>
+          <a href="#simulador">Simulador «Que problema resolvo?»</a>
+          <a href="#mapa">Mapa em África</a>
+          <a href="#glossario">Glossário</a>
+          <a href="galeria.html#quiz">Testar conhecimentos (Quiz)</a>
+        </nav>
+      </section>
+      <section class="container section" id="extras"></section>
+    </main>
+
+    <footer>
+      <div class="container footer-top">
+        <div>
+          <a class="brand footer-brand" href="../index.html" aria-label="NFA — Página inicial">
+            <img src="../assets/images/nfa-logo.webp" alt="Logótipo da NFA" width="48" height="48" loading="lazy" />
+            <span>
+              <strong>NFA<span class="brand-dot">.</span></strong>
+              <small>Novas Tecnologias para<br />o Futuro de África</small>
+            </span>
+          </a>
+          <p>Novas tecnologias. Grandes transformações.<br />Um futuro com mais possibilidades para África.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61596326303263" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://youtube.com/@nanotecnologiaparaofuturodeafr?si=IOMJjYzIRUgFNUPk" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.tiktok.com/@nfa_anotecnologia_f_afri?_r=1&_t=ZS-9BOxZqwnxga" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.instagram.com/nfa_nanotecnologia_fu_africa?rpxt=M3Rvd29zeXgwamp6" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <span>EXPLORE A NFA</span>
+          <a href="../index.html">Início</a>
+          <a href="tecnologias.html">Tecnologias</a>
+          <a href="galeria.html">Galeria</a>
+          <a href="sobre.html">Sobre Nós</a>
+        </div>
+        <div class="footer-contact">
+          <span>VAMOS CONSTRUIR O FUTURO?</span>
+          <a href="mailto:novastecnologiasparafuturo@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 6 9 7 9-7" /></svg> novastecnologiasparafuturo@gmail.com</a>
+          <a href="tel:+244943416995"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 3 4 1 1 5-3 2a15 15 0 0 0 6 6l2-3 5 1 1 4c-5 6-23-12-16-16Z" /></svg> +244 943 416 995</a>
+          <span class="africa-note">Universidade Católica de Angola — Sistemas Multimédia</span>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span class="year">2026</span> NFA — Novas Tecnologias para o Futuro de África.</span>
+        <span>De África. Para o futuro.</span>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true">
+        <button type="button" class="modal-close" aria-label="Fechar janela">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" /></svg>
+        </button>
+        <div class="modal-content"></div>
+      </section>
+    </div>
+
+    <script src="../assets/js/theme.js" defer></script>
+    <script src="../assets/js/data.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+    <script src="../assets/js/extras.js" defer></script>
+  </body>
+</html>

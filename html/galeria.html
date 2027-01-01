@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="pt">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0C1B33" />
+    <meta
+      name="description"
+      content="Galeria multimédia da NFA: vídeos educativos sobre novas tecnologias, imagens em alta definição, curiosidades científicas e quiz interativo."
+    />
+    <title>Galeria | NFA — Novas Tecnologias para o Futuro de África</title>
+
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pt_AO" />
+    <meta property="og:title" content="Galeria Multimédia & Quiz — NFA" />
+    <meta
+      property="og:description"
+      content="Explore vídeos, imagens científicas, curiosidades e teste os seus conhecimentos no quiz da NFA."
+    />
+    <meta property="og:image" content="../assets/images/og-cover.jpg" />
+
+    <link rel="icon" type="image/png" href="../assets/images/favicon.png" />
+
+    <script>
+      (function () {
+        try {
+          var t = localStorage.getItem("nfa-theme");
+          if (
+            t === "dark" ||
+            !t
+          ) {
+            document.documentElement.setAttribute("data-theme", "dark");
+            var m = document.querySelector('meta[name="theme-color"]');
+            if (m) m.setAttribute("content", "#0C1B33");
+          }
+        } catch (e) {}
+      })();
+    </script>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="../assets/css/tokens.css" />
+    <link rel="stylesheet" href="../assets/css/base.css" />
+    <link rel="stylesheet" href="../assets/css/components.css" />
+    <link rel="stylesheet" href="../assets/css/animations.css" />
+  </head>
+  <body data-page="gallery">
+    <a class="skip-link" href="#conteudo-principal">Saltar para o conteúdo principal</a>
+
+    <header class="site-header">
+      <div class="container header-inner">
+        <a class="brand" href="../index.html" aria-label="NFA — Página inicial">
+          <img src="../assets/images/nfa-logo.webp" alt="Logótipo da NFA" width="48" height="48" />
+          <span>
+            <strong>NFA<span class="brand-dot">.</span></strong>
+            <small>Novas Tecnologias para<br />o Futuro de África</small>
+          </span>
+        </a>
+
+        <nav class="navigation" aria-label="Menu principal">
+          <div class="nav-item">
+            <div class="nav-control">
+              <a href="../index.html">Início</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Início" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="../index.html#pistas">As cinco pistas <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="../index.html#curiosidade">Sabia que…? <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <div class="nav-control">
+              <a href="tecnologias.html">Tecnologias</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Tecnologias" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="tecnologias.html#nanotecnologia">Nanotecnologia <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#inteligencia-artificial">Inteligência Artificial <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#iot-drones">IoT e Drones <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#biotecnologia">Biotecnologia <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="tecnologias.html#impressao-3d">Impressão 3D <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <div class="nav-control active">
+              <a href="galeria.html" aria-current="page">Galeria</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Galeria" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="galeria.html#videos">Vídeos <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="galeria.html#imagens">Imagens <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="galeria.html#curiosidades">Curiosidades <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="galeria.html#quiz">Quiz <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="nav-item">
+            <div class="nav-control">
+              <a href="sobre.html">Sobre Nós</a>
+              <button type="button" class="nav-chevron" aria-label="Abrir submenu Sobre Nós" aria-expanded="false">
+                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m7 10 5 5 5-5" /></svg>
+              </button>
+            </div>
+            <div class="dropdown" hidden>
+              <a href="sobre.html#objetivos">Objetivos do projeto <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+              <a href="sobre.html#equipa">Equipa <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg></a>
+            </div>
+          </div>
+
+          <div class="mobile-theme-row">
+            <span>Aparência</span>
+            <button type="button" class="theme-toggle" data-theme-toggle aria-label="Mudar para modo escuro" aria-pressed="false">
+              <span data-theme-icon></span>
+            </button>
+          </div>
+        </nav>
+
+        <div class="header-actions">
+          <button type="button" class="theme-toggle" data-theme-toggle aria-label="Mudar para modo escuro" aria-pressed="false">
+            <span data-theme-icon></span>
+          </button>
+
+          <button type="button" class="button contact-button" data-open="contact">
+            Vamos conversar
+            <svg class="diagonal" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 12h15M13 5l7 7-7 7" /></svg>
+          </button>
+
+          <button type="button" class="mobile-toggle" aria-label="Abrir navegação" aria-expanded="false">
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+            <span class="hamburger-line"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <section class="page-heading">
+        <div class="container">
+          <span class="eyebrow">EXPLORE. DESCUBRA. INSPIRE-SE.</span>
+          <h1>Um olhar mais próximo<br /><span>sobre o futuro.</span></h1>
+          <p>Vídeos educativos, imagens em alta definição, descobertas científicas e desafios interativos para dar vida à sua curiosidade.</p>
+          <div class="heading-atom" aria-hidden="true">
+            <svg width="210" height="210" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4.4 19.4 9.8 16.6 18.4H7.4L4.6 9.8ZM12 4.4 7.4 18.4M12 4.4l4.6 14M4.6 9.8h14.8" stroke-width=".8" /><circle cx="12" cy="4" r="2.2" /><circle cx="20" cy="9.8" r="2.2" /><circle cx="17" cy="19.2" r="2.2" /><circle cx="7" cy="19.2" r="2.2" /><circle cx="4" cy="9.8" r="2.2" /></svg>
+          </div>
+        </div>
+      </section>
+
+      <section class="container section">
+        <div class="tabs" role="tablist" aria-label="Secções da galeria" data-default="imagens">
+          <button type="button" role="tab" id="tab-videos" aria-controls="panel-videos" data-tab="videos">Vídeos</button>
+          <button type="button" role="tab" id="tab-imagens" aria-controls="panel-imagens" data-tab="imagens">Imagens</button>
+          <button type="button" role="tab" id="tab-curiosidades" aria-controls="panel-curiosidades" data-tab="curiosidades">Curiosidades</button>
+          <button type="button" role="tab" id="tab-quiz" aria-controls="panel-quiz" data-tab="quiz">Quiz</button>
+        </div>
+
+        <!-- Separador: Vídeos -->
+        <div class="tab-panel" id="panel-videos" role="tabpanel" aria-labelledby="tab-videos" data-panel="videos" hidden>
+          <div class="video-showcase">
+            <article class="video-player-card is-main">
+              <div class="video-frame">
+                <video controls playsinline preload="none" poster="../assets/images/nfa-principal-poster.webp" aria-label="Vídeo principal da NFA">
+                  <source src="../assets/media/nfa-principal.mp4" type="video/mp4" />
+                  <track kind="captions" src="../assets/media/nfa-principal.vtt" srclang="pt" label="Português" />
+                  O seu navegador não reproduz vídeo. <a href="../assets/media/nfa-principal.mp4">Descarregar o vídeo</a>.
+                </video>
+              </div>
+              <div class="video-player-info">
+                <h3>NFA — Novas Tecnologias para o Futuro de África</h3>
+                <p>Vídeo principal (2 min 42 s): o que são tecnologias emergentes e as cinco que podem contribuir para o futuro de África.</p>
+              </div>
+            </article>
+
+            <article class="video-player-card is-soon">
+              <div class="video-frame">
+                <img src="../assets/images/nano-hero.webp" alt="Pré-visualização do vídeo sobre Nanotecnologia" loading="lazy" />
+                <span class="soon-badge">Brevemente</span>
+              </div>
+              <div class="video-player-info">
+                <h3>NFA — Nanotecnologia</h3>
+                <p>Como materiais à escala nanométrica permitem criar novos medicamentos e materiais avançados.</p>
+              </div>
+            </article>
+
+            <article class="video-player-card is-soon">
+              <div class="video-frame">
+                <img src="../assets/images/inteligencia-artificial.webp" alt="Pré-visualização do vídeo sobre Inteligência Artificial" loading="lazy" />
+                <span class="soon-badge">Brevemente</span>
+              </div>
+              <div class="video-player-info">
+                <h3>NFA — Inteligência Artificial</h3>
+                <p>Como a IA aprende com dados e apoia médicos, agricultores e estudantes.</p>
+              </div>
+            </article>
+
+            <article class="video-player-card is-soon">
+              <div class="video-frame">
+                <img src="../assets/images/agricultura.webp" alt="Pré-visualização do vídeo sobre IoT e Drones" loading="lazy" />
+                <span class="soon-badge">Brevemente</span>
+              </div>
+              <div class="video-player-info">
+                <h3>NFA — IoT e Drones</h3>
+                <p>Como sensores e drones recolhem dados no campo e chegam a zonas remotas.</p>
+              </div>
+            </article>
+
+            <article class="video-player-card is-soon">
+              <div class="video-frame">
+                <img src="../assets/images/biotecnologia.webp" alt="Pré-visualização do vídeo sobre Biotecnologia" loading="lazy" />
+                <span class="soon-badge">Brevemente</span>
+              </div>
+              <div class="video-player-info">
+                <h3>NFA — Biotecnologia</h3>
+                <p>Como os organismos vivos ajudam a criar vacinas, testes e culturas resistentes.</p>
+              </div>
+            </article>
+
+            <article class="video-player-card is-soon">
+              <div class="video-frame">
+                <img src="../assets/images/impressao-3d.webp" alt="Pré-visualização do vídeo sobre Impressão 3D" loading="lazy" />
+                <span class="soon-badge">Brevemente</span>
+              </div>
+              <div class="video-player-info">
+                <h3>NFA — Impressão 3D</h3>
+                <p>Como um modelo digital se transforma numa prótese, numa peça ou numa casa.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+
+        <!-- Separador: Imagens (preenchido por js/main.js a partir de js/data.js) -->
+        <div class="tab-panel" id="panel-imagens" role="tabpanel" aria-labelledby="tab-imagens" data-panel="imagens" hidden>
+          <div class="gallery-grid" id="gallery-grid"></div>
+        </div>
+
+        <!-- Separador: Curiosidades (preenchido por js/main.js a partir de js/data.js) -->
+        <div class="tab-panel" id="panel-curiosidades" role="tabpanel" aria-labelledby="tab-curiosidades" data-panel="curiosidades" hidden>
+          <div class="facts-grid" id="facts-grid"></div>
+        </div>
+
+        <!-- Separador: Quiz -->
+        <div class="tab-panel" id="panel-quiz" role="tabpanel" aria-labelledby="tab-quiz" data-panel="quiz" hidden>
+          <div class="quiz-panel" id="quiz-panel"></div>
+        </div>
+      </section>
+    <div style="max-width:40rem;margin:2rem auto;padding:0 1rem"><div class="explore-progress" data-progress aria-live="polite">
+          <span class="explore-progress-label"><strong data-progress-count>0</strong> de 5 tecnologias exploradas</span>
+          <span class="explore-progress-bar"><i data-progress-bar></i></span>
+          <small data-progress-done hidden>Explorou as cinco! <a href="galeria.html#quiz">Aceite o desafio do quiz</a>.</small>
+        </div></div>
+</main>
+
+    <footer>
+      <div class="container footer-top">
+        <div>
+          <a class="brand footer-brand" href="../index.html" aria-label="NFA — Página inicial">
+            <img src="../assets/images/nfa-logo.webp" alt="Logótipo da NFA" width="48" height="48" loading="lazy" />
+            <span>
+              <strong>NFA<span class="brand-dot">.</span></strong>
+              <small>Novas Tecnologias para<br />o Futuro de África</small>
+            </span>
+          </a>
+          <p>Novas tecnologias. Grandes transformações.<br />Um futuro com mais possibilidades para África.</p>
+          <div class="social-links">
+            <a href="https://www.facebook.com/profile.php?id=61596326303263" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a href="https://youtube.com/@nanotecnologiaparaofuturodeafr?si=IOMJjYzIRUgFNUPk" target="_blank" rel="noopener noreferrer">YouTube</a>
+            <a href="https://www.tiktok.com/@nfa_anotecnologia_f_afri?_r=1&_t=ZS-9BOxZqwnxga" target="_blank" rel="noopener noreferrer">TikTok</a>
+            <a href="https://www.instagram.com/nfa_nanotecnologia_fu_africa?rpxt=M3Rvd29zeXgwamp6" target="_blank" rel="noopener noreferrer">Instagram</a>
+          </div>
+        </div>
+        <div class="footer-links">
+          <span>EXPLORE A NFA</span>
+          <a href="../index.html">Início</a>
+          <a href="tecnologias.html">Tecnologias</a>
+          <a href="galeria.html">Galeria</a>
+          <a href="sobre.html">Sobre Nós</a>
+        </div>
+        <div class="footer-contact">
+          <span>VAMOS CONSTRUIR O FUTURO?</span>
+          <a href="mailto:novastecnologiasparafuturo@gmail.com"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" /><path d="m3 6 9 7 9-7" /></svg> novastecnologiasparafuturo@gmail.com</a>
+          <a href="tel:+244943416995"><svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 3 4 1 1 5-3 2a15 15 0 0 0 6 6l2-3 5 1 1 4c-5 6-23-12-16-16Z" /></svg> +244 943 416 995</a>
+          <span class="africa-note">Universidade Católica de Angola — Sistemas Multimédia</span>
+        </div>
+      </div>
+      <div class="container footer-bottom">
+        <span>© <span class="year">2026</span> NFA — Novas Tecnologias para o Futuro de África.</span>
+        <span>De África. Para o futuro.</span>
+      </div>
+    </footer>
+
+    <div class="modal-backdrop" hidden>
+      <section class="modal" role="dialog" aria-modal="true">
+        <button type="button" class="modal-close" aria-label="Fechar janela">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 6 12 12M6 18 18 6" /></svg>
+        </button>
+        <div class="modal-content"></div>
+      </section>
+    </div>
+
+    <script src="../assets/js/theme.js" defer></script>
+    <script src="../assets/js/data.js" defer></script>
+    <script src="../assets/js/main.js" defer></script>
+  </body>
+</html>
